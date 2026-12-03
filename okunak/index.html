@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gizlilik Politikası — Okunak</title>
+  <style>
+    :root {
+      --bg: #f7f4eb;
+      --surface: #eae6d9;
+      --text: #222b24;
+      --muted: #515d51;
+      --accent: #28583e;
+      --border: #d6d9c9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      padding: 32px 20px 64px;
+    }
+    main { max-width: 680px; margin: 0 auto; }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--accent);
+      font-size: 2rem;
+      margin-bottom: 6px;
+    }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    h2 {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin: 24px 0 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p, li { font-size: 0.98rem; margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 20px;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+    .card strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Okunak — Gizlilik Politikası</h1>
+    <p class="updated">Son güncelleme: 2 Aralık 2026</p>
+
+    <p><strong>Okunak</strong>, tamamen ücretsiz ve reklamsız bir Kur’an okuma desteği uygulamasıdır.</p>
+
+    <h2>Toplanan Veriler</h2>
+    <ul>
+      <li>Okunak okuma geçmişinizi, tercihlerinizi veya yer imlerinizi sunucuya yüklemez.</li>
+      <li>Hesap oluşturma, giriş yapma, analitik, çerez izleme, konum erişimi veya reklam SDK’sı bulunmaz.</li>
+      <li>Kur’an metni, Türkçe okunuş, Diyanet meali, kelime anlamları ve 27 rehber ses klibi cihazda <strong>tamamen çevrimdışı</strong> çalışır. Kullanıcı ses oynatma veya indirme başlatmadan hiçbir dış ağ isteği yapılmaz.</li>
+      <li>Android uygulamasındaki <code>INTERNET</code> izni, kullanıcı isteğe bağlı tilâvet, çevrimiçi kelime sesi veya ses indirmesi başlattığında Quran.com / QuranCDN (<code>api.qurancdn.com</code>, <code>download.quranicaudio.com</code>, <code>audio.qurancdn.com</code>) üzerinden ses dosyalarını ve zaman damgalarını almak için kullanılır. Bu isteklerde seçilen dosya ve bağlantı için gerekli ağ bilgileri sağlayıcıya ulaşır. İndirilen surelerde uygun zaman bilgisi varsa kelime sesi çevrimdışı çalışır.</li>
+    </ul>
+
+    <h2>Cihaz İçi Saklama ve Yedekleme</h2>
+    <ul>
+      <li>Seçtiğiniz tema, yazı boyutu, okuma modu, okunuş tercihleri, kaldığınız konum, yer imleri ve yerel günlük okuma / hatim ilerlemesi yalnızca kendi cihazınızda (<code>localStorage</code>), indirilen sure sesleri ise Android’de uygulamanın özel dosya dizininde (web sürümünde <code>Cache Storage</code>) saklanır.</li>
+      <li>Android bulut yedeklemesi (<code>allowBackup="false"</code>) ve Android 12+ cihazdan cihaza aktarım kuralları (<code>dataExtractionRules</code>) kapalıdır; yerel tercihleriniz otomatik olarak cihaz dışına aktarılmaz.</li>
+      <li>İsterseniz <strong>Ayarlar &rarr; Yerel yedek</strong> bölümünden ayarlarınızı, okuma konumunuzu ve yer iminizi kendi seçtiğiniz bir JSON dosyasına kaydedebilir veya geri yükleyebilirsiniz.</li>
+      <li>Uygulamayı kaldırdığınızda bu yerel tercihler de silinir.</li>
+    </ul>
+
+    <h2>Kaynaklar ve Atıflar</h2>
+    <div class="card">
+      <strong>Arapça Metin:</strong> Açık Kur’an ve Mahfuz üzerinden Quran.com (Uthmânî)<br>
+      <strong>Türkçe Okunuş Tabanı:</strong> Muhammet Abay (Tanzil)<br>
+      <strong>Meal:</strong> Diyanet İşleri Başkanlığı<br>
+      <strong>Kelime Karşılıkları:</strong> QuranWBW Türkçe veri ailesi<br>
+      <strong>Yazı Tipleri:</strong> Scheherazade New ve Andika (SIL Open Font License)<br>
+      <strong>Rehber Sesleri (Çevrimdışı):</strong> QuranCDN WBW (21 kelime) &amp; Mishary Rashid Alafasy (6 kısa ayet)<br>
+      <strong>İsteğe Bağlı Tilâvet ve Kelime Sesleri:</strong> Mishary Rashid Alafasy &amp; QuranCDN (<code>api.qurancdn.com</code>, <code>download.quranicaudio.com</code>, <code>audio.qurancdn.com</code>)
+    </div>
+
+    <h2>İletişim</h2>
+    <p>Gizlilik politikası veya uygulama hakkında sorularınız için Google Play mağaza sayfasındaki geliştirici iletişim e-posta adresi üzerinden ulaşabilirsiniz.</p>
+  </main>
+</body>
+</html>
