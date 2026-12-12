@@ -53,13 +53,14 @@
       <li>Satır Aralı Kur’an-ı Kerim okuma geçmişinizi, tercihlerinizi veya yer imlerinizi sunucuya yüklemez.</li>
       <li>Hesap oluşturma, giriş yapma, analitik, çerez izleme, konum erişimi veya reklam SDK’sı bulunmaz.</li>
       <li>Kur’an metni, Türkçe okunuş, Diyanet ve Elmalılı Hamdi Yazır mealleri, kelime anlamları ve 27 rehber ses klibi cihazda çevrimdışı çalışır. Yasal bilgiler ve gizlilik politikası bağlantıları tarayıcıda açılır.</li>
-      <li>Android uygulamasındaki <code>INTERNET</code> izni, kullanıcı isteğe bağlı tilâvet, çevrimiçi kelime sesi veya ses indirmesi başlattığında Quran.com / QuranCDN (<code>api.qurancdn.com</code>, <code>download.quranicaudio.com</code>, <code>audio.qurancdn.com</code>) üzerinden ses dosyalarını ve zaman damgalarını almak için kullanılır. Bu isteklerde seçilen dosya ve bağlantı için gerekli ağ bilgileri sağlayıcıya ulaşır. İndirilen surelerde uygun zaman bilgisi varsa kelime sesi çevrimdışı çalışır.</li>
+      <li>Uygulama, kullanıcı isteğe bağlı tilâvet, çevrimiçi kelime sesi veya ses indirmesi başlattığında Quran.com / QuranCDN (<code>api.qurancdn.com</code>, <code>download.quranicaudio.com</code>, <code>audio.qurancdn.com</code>) üzerinden ses dosyalarını ve zaman damgalarını alır. Bu isteklerde seçilen dosya ve bağlantı için gerekli ağ bilgileri sağlayıcıya ulaşır. İndirilen surelerde uygun zaman bilgisi varsa kelime sesi çevrimdışı çalışır.</li>
     </ul>
 
     <h2>Cihaz İçi Saklama ve Yedekleme</h2>
     <ul>
-      <li>Seçtiğiniz tema, yazı boyutu, okuma modu, okunuş tercihleri, kaldığınız konum, yer imleri ve yerel günlük okuma / hatim ilerlemesi yalnızca kendi cihazınızda (<code>localStorage</code>), indirilen sure sesleri ise Android’de uygulamanın özel dosya dizininde (web sürümünde <code>Cache Storage</code>) saklanır.</li>
+      <li>Seçtiğiniz tema, yazı boyutu, okuma modu, okunuş tercihleri, kaldığınız konum, yer imleri ve yerel günlük okuma / hatim ilerlemesi uygulamanın cihaz içi verilerinde (<code>localStorage</code>), indirilen sure sesleri ise Android ve iOS’ta uygulamanın özel dosya dizininde (web sürümünde <code>Cache Storage</code>) saklanır.</li>
       <li>Android bulut yedeklemesi (<code>allowBackup="false"</code>) ve Android 12+ cihazdan cihaza aktarım kuralları (<code>dataExtractionRules</code>) kapalıdır; yerel tercihleriniz otomatik olarak cihaz dışına aktarılmaz.</li>
+      <li>iOS’ta indirilen sesler sistem yedeğine dahil edilmez. Okuma tercihleri ve ilerlemenin sistem yedeğine alınması iOS yedekleme ayarlarına bağlıdır.</li>
       <li><strong>Ayarlar &rarr; Yedek ve sıfırlama</strong> bölümünden ayarlarınızı, okuma konumunuzu, yer imlerinizi ve hatim kaydınızı kendi seçtiğiniz bir JSON dosyasına kaydedebilir veya geri yükleyebilirsiniz.</li>
       <li>Uygulamayı kaldırdığınızda bu yerel tercihler de silinir.</li>
     </ul>
@@ -68,7 +69,7 @@
     <p>Uygulamada kullanılan dijital verilerin atıfları ve lisans metinleri <a href="https://skonuksal.github.io/ayetle-privacy/satir-arali/yasal/">Yasal bilgiler</a> sayfasında yer alır.</p>
 
     <h2>İletişim</h2>
-    <p>Gizlilik politikası veya uygulama hakkında sorularınız için Google Play mağaza sayfasındaki geliştirici iletişim e-posta adresi üzerinden ulaşabilirsiniz.</p>
+    <p>Gizlilik politikası veya uygulama hakkında sorularınız için uygulamanın mağaza sayfasındaki geliştirici iletişim e-posta adresi üzerinden ulaşabilirsiniz.</p>
   </main>
 </body>
 </html>
