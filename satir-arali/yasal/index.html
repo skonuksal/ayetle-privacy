@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <title>Yasal bilgiler — Satır Aralı Kur’an-ı Kerim</title>
+  <style>
+    :root {
+      background: #f7f4eb;
+      color: #222b24;
+      font: 100%/1.6 system-ui, sans-serif;
+    }
+    body { margin: 0; }
+    main { max-width: 38rem; margin: auto; padding: clamp(1.25rem, 6vw, 3.5rem) 1.25rem; }
+    header p { color: #515d51; font-weight: 600; }
+    h1 { margin: .25rem 0 1.5rem; color: #28583e; font: 700 clamp(2rem, 7vw, 3rem)/1.15 Georgia, serif; }
+    h2 { margin: 0 0 .75rem; font-size: 1.15rem; line-height: 1.3; }
+    section { padding: 1.25rem 0; border-top: 1px solid #d6d9c9; }
+    p, dl { margin: 0; }
+    dt { font-weight: 600; }
+    dd { margin: .1rem 0 .85rem; }
+    dd:last-child { margin-bottom: 0; }
+    a { color: #28583e; text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid #28583e; outline-offset: 3px; }
+    .links { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
+    .links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+    footer { border-top: 1px solid #d6d9c9; padding-top: .5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>Satır Aralı Kur’an-ı Kerim</p>
+      <h1>Yasal bilgiler</h1>
+    </header>
+
+    <section aria-labelledby="kod">
+      <h2 id="kod">Uygulama kodu</h2>
+      <p>© 2026 Samet Konuksal. Uygulama kodunun geliştiriciye ait bölümlerinin tüm hakları saklıdır.</p>
+      <div class="links">
+        <a href="./uygulama-lisansi.txt">Uygulama lisansı ve önceki MIT bildirimi</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="veriler">
+      <h2 id="veriler">Dijital metin, okunuş ve ses</h2>
+      <dl>
+        <dt>Kur’an metninin dijital yazımları</dt>
+        <dd>Medine hattı (Uthmânî) için <a href="https://api.quran.com/api/v4/quran/verses/uthmani_tajweed">Quran.com</a>, Türkiye yazımı için <a href="https://acikkuran.com/">Açık Kur’an</a>.</dd>
+        <dt>Türkçe okunuş</dt>
+        <dd><a href="https://tanzil.net/trans/">Muhammet Abay’ın Çeviriyazı metni (Tanzil)</a>.</dd>
+        <dt>Mealler ve kelime anlamları</dt>
+        <dd><a href="https://kuran.diyanet.gov.tr/">Diyanet İşleri Başkanlığı</a> ve <a href="https://tanzil.net/trans/tr.yazir">Elmalılı Hamdi Yazır (Tanzil, tr.yazir)</a>. Kelime karşılıklarının temeli <a href="https://quranwbw.com/">QuranWBW</a> verisidir.</dd>
+        <dt>Tilâvet ve kelime sesleri</dt>
+        <dd>Mishary Rashid Alafasy tilâveti ve <a href="https://quran.com/">Quran.com</a> üzerinden sunulan QuranCDN sesleri ve zaman verisi. Rehberdeki ayet örnekleri <a href="https://everyayah.com/">EveryAyah</a>.</dd>
+      </dl>
+      <div class="links">
+        <a href="https://tanzil.net/trans/">Tanzil çevirilerinin ticari olmayan kullanım koşulları</a>
+        <a href="./tanzil.txt">Tanzil metin bildirimi</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="yazi-tipleri">
+      <h2 id="yazi-tipleri">Yazı tipleri</h2>
+      <p>SIL Global’in <a href="https://software.sil.org/scheherazade/">Scheherazade New</a> ve <a href="https://software.sil.org/andika/">Andika</a> yazı tipleri SIL Open Font License 1.1 ile dağıtılır.</p>
+      <div class="links">
+        <a href="./scheherazade-new-OFL.txt">Scheherazade New lisansı</a>
+        <a href="./andika-OFL.txt">Andika lisansı</a>
+      </div>
+    </section>
+
+    <footer class="links">
+      <a href="../">Gizlilik politikası</a>
+    </footer>
+  </main>
+</body>
+</html>
